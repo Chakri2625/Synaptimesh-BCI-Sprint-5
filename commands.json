@@ -1,0 +1,24 @@
+{
+    "NEUTRAL": {
+        "PUSH": "PYTHON",
+        "LIFT": "EMBEDDED",
+        "RIGHT": "MOBILE",
+        "LEFT": "IOT"
+    },
+
+    "PYTHON": {
+        "DROP": "NEUTRAL"
+    },
+
+    "EMBEDDED": {
+        "DROP": "NEUTRAL"
+    },
+
+    "MOBILE": {
+        "DROP": "NEUTRAL"
+    },
+
+    "IOT": {
+        "DROP": "NEUTRAL"
+    }
+}
